@@ -2,7 +2,7 @@
 # docker compose -p medislot-postgis -f compose.yaml -f compose.postgis.yaml up -d --build
 services:
   db:
-    image: postgis/postgis:18-3.6@sha256:4a43e3c3e5d55b9208240fc71db543b79c638766280c625a425bd0a2390989c4
+    image: postgis/postgis:18-3.7@sha256:d15ce49573815bae77db4299ef43571efe5cb334eb9002a761492b6ce3f21269
     # image publiée pour amd64 seulement
     platform: linux/amd64
   backend:
